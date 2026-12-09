@@ -200,6 +200,7 @@ Backend Fundamentals
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Souravraj1809/Souravraj1809/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Souravraj1809/Souravraj1809/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/Souravraj1809/Souravraj1809/tree/master/2409-count-days-spent-together) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Souravraj1809/Souravraj1809/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
@@ -251,6 +252,7 @@ Backend Fundamentals
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Souravraj1809/Souravraj1809/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Souravraj1809/Souravraj1809/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
 |  |
 | ------- |
