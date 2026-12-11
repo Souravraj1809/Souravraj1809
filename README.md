@@ -166,6 +166,7 @@ Backend Fundamentals
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Souravraj1809/Souravraj1809/tree/master/0022-generate-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Souravraj1809/Souravraj1809/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Souravraj1809/Souravraj1809/tree/master/0509-fibonacci-number) |
 ## Sorting
@@ -196,6 +197,7 @@ Backend Fundamentals
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Souravraj1809/Souravraj1809/tree/master/0022-generate-parentheses) |
 | [0692-top-k-frequent-words](https://github.com/Souravraj1809/Souravraj1809/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Souravraj1809/Souravraj1809/tree/master/0767-reorganize-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Souravraj1809/Souravraj1809/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -276,4 +278,12 @@ Backend Fundamentals
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Souravraj1809/Souravraj1809/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Souravraj1809/Souravraj1809/tree/master/3360-stone-removal-game) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/Souravraj1809/Souravraj1809/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/Souravraj1809/Souravraj1809/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
