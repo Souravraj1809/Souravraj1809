@@ -136,6 +136,7 @@ Backend Fundamentals
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Souravraj1809/Souravraj1809/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Souravraj1809/Souravraj1809/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Souravraj1809/Souravraj1809/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Souravraj1809/Souravraj1809/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -182,6 +183,7 @@ Backend Fundamentals
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Souravraj1809/Souravraj1809/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Souravraj1809/Souravraj1809/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Souravraj1809/Souravraj1809/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3842-toggle-light-bulbs](https://github.com/Souravraj1809/Souravraj1809/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -212,6 +214,7 @@ Backend Fundamentals
 | [0621-task-scheduler](https://github.com/Souravraj1809/Souravraj1809/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/Souravraj1809/Souravraj1809/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Souravraj1809/Souravraj1809/tree/master/0767-reorganize-string) |
+| [3842-toggle-light-bulbs](https://github.com/Souravraj1809/Souravraj1809/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -279,6 +282,7 @@ Backend Fundamentals
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Souravraj1809/Souravraj1809/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Souravraj1809/Souravraj1809/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/Souravraj1809/Souravraj1809/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
