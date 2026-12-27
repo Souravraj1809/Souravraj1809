@@ -158,6 +158,7 @@ Backend Fundamentals
 | [3360-stone-removal-game](https://github.com/Souravraj1809/Souravraj1809/tree/master/3360-stone-removal-game) |
 | [3516-find-closest-person](https://github.com/Souravraj1809/Souravraj1809/tree/master/3516-find-closest-person) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Souravraj1809/Souravraj1809/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/Souravraj1809/Souravraj1809/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -207,6 +208,7 @@ Backend Fundamentals
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Souravraj1809/Souravraj1809/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/Souravraj1809/Souravraj1809/tree/master/2409-count-days-spent-together) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Souravraj1809/Souravraj1809/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Souravraj1809/Souravraj1809/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -283,6 +285,7 @@ Backend Fundamentals
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Souravraj1809/Souravraj1809/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Souravraj1809/Souravraj1809/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Souravraj1809/Souravraj1809/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Souravraj1809/Souravraj1809/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
