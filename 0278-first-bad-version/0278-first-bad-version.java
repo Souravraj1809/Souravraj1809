@@ -3,19 +3,20 @@
 
 public class Solution extends VersionControl {
     public int firstBadVersion(int n) {
-        int left = 1;
-        int right = n;
-        int ans  = 1;
-        while(left <= right){
-            int guess = left + (right - left) / 2;
-            if(isBadVersion(guess)){
-                ans = guess;
-                right = guess-1;
+        int low = 1;
+        int high = n;
+        while(low < high){
+            int guess = low + (high - low) / 2;
+            if(isBadVersion(guess) == false){
+                low = guess + 1;
             }
             else{
-                left = guess + 1;
+                high = guess;
             }
+            
+
         }
-        return ans;
+        return low;
+        
     }
 }
