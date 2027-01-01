@@ -142,6 +142,7 @@ Backend Fundamentals
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Souravraj1809/Souravraj1809/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/Souravraj1809/Souravraj1809/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/Souravraj1809/Souravraj1809/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Souravraj1809/Souravraj1809/tree/master/0367-valid-perfect-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Souravraj1809/Souravraj1809/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Souravraj1809/Souravraj1809/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -294,4 +295,8 @@ Backend Fundamentals
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Souravraj1809/Souravraj1809/tree/master/0022-generate-parentheses) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Souravraj1809/Souravraj1809/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
